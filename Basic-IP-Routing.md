@@ -17,3 +17,12 @@ interface TokenRing1/0
 ip route 0.0.0.0 0.0.0.0 192.168.10.1
 !
 ```
+
+
+The token ring TCP/IP config is:
+```
+IP Address:  172.20.0.99
+Subnet Mask: 255.255.255.0
+Gateway:     172.20.0.1
+DNS Server:  192.168.10.2
+```
