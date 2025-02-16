@@ -1,5 +1,7 @@
 This one is my favorite config for routing between networks and still have most local _and_ internet services work fine. This is technically a double NAT however, which may cause problems with a couple services. Basic FTP and SMB to the ethernet network work fine though.
 
+Credits: Thanks to @jhorvath911 for helping with this one.
+
 Basic version, no additional services (static Token-Ring clients, using ethernet DNS):
 ```
 interface FastEthernet1/0
