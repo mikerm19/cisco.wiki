@@ -39,6 +39,7 @@ Note: You can use a DHCP address for the outside interface. This configuration a
 ***
 
 DHCP and DNS for Token-Ring clients version (Using the DNS server on the ethernet side as a resolver for the router):
+(The excluded-address range just makes sure clients only get 100-254 as an address, it is optional)
 ```
 ip dhcp excluded-address 172.20.0.1 172.20.0.99
 !
@@ -74,4 +75,6 @@ access-list 100 permit ip 172.20.0.0 0.0.0.255 any
 ```
 
 Token-Ring client configuration:
-```DHCP```
+```
+DHCP
+```
