@@ -1,3 +1,3 @@
 Welcome to the cisco wiki!
 
-[Basic IP Routing]
+[[Basic IP Routing]]
