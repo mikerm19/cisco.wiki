@@ -5,5 +5,5 @@ The following configs assume this network layout. This particular setup was chos
 ![](https://github.com/mikerm19/cisco/blob/main/tokenring/CISCO_Token_Ring_Diag.png)
 
 
-*[[Basic IP Routing]]
-*[[VLAN Routing]]
+* [[Basic IP Routing]]
+* [[VLAN Routing]]
