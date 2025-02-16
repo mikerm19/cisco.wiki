@@ -71,3 +71,6 @@ ip nat inside source list 100 interface FastEthernet1/0 overload
 access-list 100 permit ip 192.168.10.0 0.0.0.255 any
 access-list 100 permit ip 172.20.0.0 0.0.0.255 any
 ```
+
+Token-Ring client configuration:
+```DHCP```
