@@ -19,7 +19,7 @@ ip route 0.0.0.0 0.0.0.0 192.168.10.1
 ```
 
 
-The token ring TCP/IP config is:
+The token ring client's TCP/IP config is:
 ```
 IP Address:  172.20.0.99
 Subnet Mask: 255.255.255.0
