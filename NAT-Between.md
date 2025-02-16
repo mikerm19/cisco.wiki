@@ -1,6 +1,6 @@
 This one is my favorite config for routing between networks and still have most local _and_ internet services work fine. This is technically a double NAT however, which may cause problems with a couple services. Basic FTP and SMB to the ethernet network work fine though.
 
-Basic version, no additional services (static clients, using ethernet DNS):
+Basic version, no additional services (static Token-Ring clients, using ethernet DNS):
 ```
 interface FastEthernet1/0
  ip address 192.168.10.95 255.255.255.0
@@ -37,7 +37,7 @@ Note: You can use a DHCP address for the outside interface. This configuration a
 
 ***
 
-DHCP and DNS for TokenRing clients version (Using the DNS server on the ethernet side as a resolver for the router):
+DHCP and DNS for Token-Ring clients version (Using the DNS server on the ethernet side as a resolver for the router):
 ```
 ip dhcp excluded-address 172.20.0.1 172.20.0.99
 !
