@@ -12,7 +12,6 @@ interface FastEthernet1/0
 !
 interface TokenRing1/0
  ip address 172.20.0.1 255.255.255.0
- ip helper-address 192.168.10.1
  ip nat inside
  ring-speed 16
 !
