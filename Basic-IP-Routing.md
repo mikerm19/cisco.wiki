@@ -3,6 +3,7 @@ This config works, but there are problems. A lot of services like SMB and FTP on
 Note: The default gateway of the ethernet clients must have a static route defined to the token ring's network. For example, the route would be:
 ```ip route 172.20.0.0 255.255.255.0 192.168.10.95``` in this case. If the default route is the router that the token ring network is attached to, then you don't need the extra step.
 
+CISCO router config:
 ```
 !
 interface FastEthernet1/0
@@ -19,7 +20,7 @@ ip route 0.0.0.0 0.0.0.0 192.168.10.1
 ```
 
 
-The token ring client's TCP/IP config is:
+Token ring client's TCP/IP config:
 ```
 IP Address:  172.20.0.99
 Subnet Mask: 255.255.255.0
