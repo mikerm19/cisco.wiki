@@ -10,7 +10,6 @@ source-bridge transparent 10 11 1 1
 bridge irb
 !
 interface FastEthernet1/0
- ip address 192.168.10.95 255.255.255.0
  duplex auto
  speed auto
  bridge-group 1
