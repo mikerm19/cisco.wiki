@@ -1,5 +1,7 @@
 This method puts the token ring as an "extension" of the ethernet network. The token ring side has the same IP addresses as the ethernet side (ignore the 172.20.0.x network in the diagram). I have not been able to get DHCP to work through the bridge.
 
+Credits: [CISCO Forum Post](https://community.cisco.com/t5/switching/routing-between-token-ring-and-ethernet/td-p/1068716)
+
 Transparent bridge:
 ```
 !
