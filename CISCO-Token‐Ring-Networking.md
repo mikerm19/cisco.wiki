@@ -6,6 +6,10 @@ The following configs assume this network layout. This particular setup was chos
 
 These configurations were created on a CISCO 3725 with a NM-1FE1R2W module, using the two onboard ports on the module (TokenRing 1/0 and FastEthernet 1/0). You can use any ethernet interface though.
 
+Routing
 * [[Basic IP Routing]] - Easiest, has some flaws
 * [[NAT Between]] - A little more configuration, but works really well (and my favorite)
 * [[VLAN Routing]]
+
+Bridging
+* [[Transparent Bridge]]
