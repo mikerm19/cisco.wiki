@@ -2,7 +2,7 @@ Below is my config for connecting to T-Mobile 4G, and serving as a DHCP server w
 
 ***
 
-`
+```
 hostname MyRouter
 !
 boot-start-marker
@@ -223,4 +223,5 @@ scheduler allocate 20000 1000
 !
 !
 !
-end`
+end
+```
